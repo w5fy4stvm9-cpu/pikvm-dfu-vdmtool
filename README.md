@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the work by **MacStadium** (GitHub: [macstadium](https://github.com/macstadium)), from [macstadium/pikvm-dfu-vdmtool](https://github.com/macstadium/pikvm-dfu-vdmtool). That project is a fork of [tperfitt/vdmtool](https://github.com/tperfitt/vdmtool), which originates from [graycatlabs/usb-c-arduino](https://github.com/graycatlabs/usb-c-arduino). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # Introduction
 
 This is a simple tool for sending and receiving USB-PD VDM messages using a FUSB302, based on [usb-c-arduino](https://github.com/graycatlabs/usb-c-arduino).
