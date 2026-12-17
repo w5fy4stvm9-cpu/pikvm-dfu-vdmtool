@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [macstadium](https://github.com/macstadium) project's [pikvm-dfu-vdmtool](https://github.com/macstadium/pikvm-dfu-vdmtool). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 > **Credit:** This is a copy of the work by **MacStadium** (GitHub: [macstadium](https://github.com/macstadium)), from [macstadium/pikvm-dfu-vdmtool](https://github.com/macstadium/pikvm-dfu-vdmtool). That project is a fork of [tperfitt/vdmtool](https://github.com/tperfitt/vdmtool), which originates from [graycatlabs/usb-c-arduino](https://github.com/graycatlabs/usb-c-arduino). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
 
 # Introduction
